@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang='es' data-theme="dark">
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>No Estas Solo, Nuestro Apoyo Cuenta</title>
+    <link rel='stylesheet' href='https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css'>
+    <link rel='stylesheet' href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class='container'>
+        <nav>
+            <ul>
+               <li><strong style="font-size: 1.5rem;">🤝 Nuestro Apoyo Cuenta</strong></li>
+            </ul>
+            <ul>
+                <li><a href="{{ url_for('acuerdos') }}">Acuerdos</a></li>
+                <li><a href="{{ url_for('situaciones') }}">Situaciones</a></li>
+                <li><a href="{{ url_for('compromisos') }}">Compromisos</a></li>
+                <li><a href="{{ url_for('recursos') }}" role="button" class="outline">Recursos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container">
+        <section class="hero-section">
+            <hgroup>
+                <h1>Tienes nuestro apoyo, no estás solo</h1>
+                <p>Un espacio seguro para mejorar la sana convivencia en nuestro entorno escolar y social, promoviendo el bienestar emocional entre compañeros.</p>
+            </hgroup>
+            <div class="hero-buttons">
+                <p>recursos para solicitar ayuda:</p>
+                <a href="{{ url_for('recursos') }}" role="button" class="secondary">Ver líneas de ayuda</a>
+            </div>
+        </section>
+
+        <hr>
+        <section>
+            <h3>Explora nuestra plataforma</h3>
+            <div class="grid">
+                <article>
+                    <header><strong>Acuerdos</strong></header>
+                    <p>Acuerdos de compañeros de clase para mejorar la convivencia y el respeto hacia los demas.</p>
+                    <footer>
+                        <a href="{{ url_for('acuerdos') }}" class="secondary">Leer acuerdos →</a>
+                    </footer>
+                </article>
+
+                <article>
+                    <header><strong>Situaciones</strong></header>
+                    <p>Observar situacines de estres,conflico y aislamiento y como actuar ante ellas.</p>
+                    <footer>
+                        <a href="{{ url_for('situaciones') }}" class="secondary">Explorar casos →</a>
+                    </footer>
+                </article>
+
+                <article>
+                    <header><strong>Compromisos</strong></header>
+                    <p>Compromisos que podemos tomar para acompañar,incluir y respaldar a los que nos rodean.</p>
+                    <footer>
+                        <a href="{{ url_for('compromisos') }}" class="secondary">Ver compromisos →</a>
+                    </footer>
+                </article>
+            </div>
+        </section>
+
+        
+    </main>
+</body>
+</html>

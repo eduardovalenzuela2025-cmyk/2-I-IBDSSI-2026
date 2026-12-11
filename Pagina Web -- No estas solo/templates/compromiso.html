@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <h1>Compromiso</h1>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    
+    <main>
+        <h4> Escuchar, Escuchar y Escuchar </h4>
+        <h6> Cuando escuchamos a otros con respeto ellos sienten confianza en ellos y que se esta interesando en lo que pienzan </h6>
+        <h6>
+            mas el interes y la confianza les ayuda a pensar claramente y con creatividad,
+            es necesario escucharlos, es especial los adolecentes ya que al principio los
+            adultos raramente les importa lo que ellso piensan, sin embargo si se logra
+            atravesar su actitud, los adolecentes estaran encantados de expresar loque piensan
+
+            para mantener el compromiso ya sea en grupo o organizacion
+            se debe pensar en cada persona como un lider en potencia, ya que veran que tendran
+            un sentimiento de titularidad o propiedad sobre el grupo
+        </h6>
+
+        <h4>Nuestros compromisos para una sana convivencia</h4>
+        <ul>
+            <li><strong>Escuchar sin juzgar:</strong> Prestar atención real cuando alguien habla, validando sus emociones sin interrumpir.</li>
+            <li><strong>Tratar con respeto y empatía:</strong> Ponernos en el lugar del otro antes de opinar o reaccionar.</li>
+            <li><strong>Brindar apoyo oportuno:</strong> Ofrecer ayuda o acompañar a quien atraviesa un momento difícil, sin imponer soluciones.</li>
+            <li><strong>Fomentar la participación:</strong> Dar voz y valor a las ideas de todos, especialmente de los más jóvenes.</li>
+            <li><strong>Crear espacios seguros:</strong> Mantener la confidencialidad y un ambiente de confianza donde nadie tema expresarse.</li>
+        </ul>
+
+        <hr>
+
+        <section>
+            <article>
+                <header><strong>Elige tu compromiso de hoy</strong></header>
+                <form id="form-compromiso">
+                    <label for="opcion-compromiso">¿Con qué acción te comprometes esta semana?</label>
+                    <select id="opcion-compromiso" required>
+                        <option value="" disabled selected>Selecciona un compromiso...</option>
+                        <option value="Escuchar sin juzgar e interrumpir">Escuchar sin juzgar e interrumpir</option>
+                        <option value="Tratar a los demás con respeto y empatía">Tratar a los demás con respeto y empatía</option>
+                        <option value="Brindar apoyo a alguien que lo necesite">Brindar apoyo a alguien que lo necesite</option>
+                        <option value="Fomentar la participación de los demás">Fomentar la participación de los demás</option>
+                        <option value="Mantener un espacio seguro y de confianza">Mantener un espacio seguro y de confianza</option>
+                    </select>
+
+                    <label for="nombre-usuario">Tu nombre (opcional):</label>
+                    <input type="text" id="nombre-usuario" placeholder="Escribe tu nombre">
+
+                    <button type="submit">Asumir compromiso</button>
+                </form>
+
+                <!-- Mensaje de confirmación oculto por defecto -->
+                <p id="mensaje-confirmacion" style="display: none; margin-top: 1rem;"></p>
+            </article>
+        </section>
+    </main>
+
+    <script>
+        document.getElementById('form-compromiso').addEventListener('submit', function(event) {
+            event.preventDefault();
+            const compromiso = document.getElementById('opcion-compromiso').value;
+            const nombre = document.getElementById('nombre-usuario').value.trim();
+            const mensaje = document.getElementById('mensaje-confirmacion');
+
+            const saludo = nombre ? `Gracias, <strong>${nombre}</strong>.` : '¡Gracias!';
+            mensaje.innerHTML = `${saludo} Tu compromiso seleccionado es: <strong>"${compromiso}"</strong>.`;
+            mensaje.style.display = 'block';
+        });
+    </script>
+    </main>
+</body>
+</html>

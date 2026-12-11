@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+     <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Recursos</title>
+    <link rel='stylesheet' href='https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css'>
+     <link rel='stylesheet' href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<nav class="container menu">
+        <ul>
+            <li><strong>Bienestar</strong></li>
+        </ul>
+        <ul>
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/recursos" aria-current="page">Recursos</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <header style="text-align: center; margin-bottom: 2rem;">
+            <h1>Recuerda darte un espacio</h1>
+            <p>Aqui encontraras herramientas practicas y lineas de apoyo por si quieres hablar con alguien.</p>
+        </header>
+
+        <section>
+            <h2>Videos para salir de el estres</h2>
+            <p>Dedica unos minutos a respirar, desconectar del ruido diario y reconectar contigo.</p>
+            
+            <div class="grid">
+                <article>
+                    <header><strong>Meditación y calma</strong></header>
+                    <p>Un espacio breve para reducir el estrés, soltar la tensión acumulada y recuperar el enfoque.</p>
+                    <footer>
+                        <a href="https://youtu.be/rS1_Bej320g?si=yRi7WXF4PrOsi02f" target="_blank" rel="noopener noreferrer" role="button" class="outline">
+                            Ver video 1 en YouTube
+                        </a>
+                    </footer>
+                </article>
+
+                <article>
+                    <header><strong>Pausa consciente</strong></header>
+                    <p>Ideal para escuchar cuando sientes saturación mental y necesitas un momento de tranquilidad.</p>
+                    <footer>
+                        <a href="https://youtu.be/vXDzaGNyrLY?si=Zt6jXrRN-SjCVU6K" target="_blank" rel="noopener noreferrer" role="button" class="outline">
+                            Ver video 2 en YouTube
+                        </a>
+                    </footer>
+                </article>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- Sección 2: Ejercicios rápidos -->
+        <section>
+            <h2>Técnicas rápidas de regulación</h2>
+            <div class="grid">
+                <article>
+                    <h4>Respiración 4-7-8</h4>
+                    <p>Inhala por la nariz durante <strong>4 segundos</strong>, mantén el aire <strong>7 segundos</strong> y exhala suavemente por la boca durante <strong>8 segundos</strong>. Repite 4 veces.</p>
+                </article>
+                <article>
+                    <h4>Regla 5-4-3-2-1</h4>
+                    <p>Nombra <strong>5</strong> cosas que ves, <strong>4</strong> que puedes tocar, <strong>3</strong> que escuchas, <strong>2</strong> que hueles y <strong>1</strong> que puedes saborear para volver al presente.</p>
+                </article>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- Sección 3: Líneas de ayuda -->
+        <section>
+            <h2>Líneas de ayuda y apoyo emocional</h2>
+            <p>No tienes que atravesar momentos difíciles en soledad. Estos servicios son <strong>gratuitos, confidenciales y disponibles las 24 horas</strong>:</p>
+
+            <article>
+                <ul>
+                    <li>
+                        <strong>México — Línea de la Vida:</strong> 
+                        Llama al <a href="tel:8009112000"><strong>800 911 2000</strong></a> (Atención psicológica y apoyo en crisis 24/7).
+                    </li>
+                    <li>
+                        <strong>México — SAPTEL:</strong> 
+                        Llama al <a href="tel:5552598121"><strong>55 5259 8121</strong></a> (Consejería psicológica gratuita a distancia).
+                    </li>
+                    <li>
+                        <strong>Emergencias generales (México y EE. UU.):</strong> 
+                        Marca al <a href="tel:911"><strong>911</strong></a> si tú o alguien más corre peligro inmediato.
+                    </li>
+                    <li>
+                        <strong>Estados Unidos — Línea de Prevención del Suicidio y Crisis:</strong> 
+                        Llama o envía un SMS al <a href="tel:988"><strong>988</strong></a> (Disponible en español).
+                    </li>
+                    <li>
+                        <strong>España — Línea de Atención a la Conducta Suicida:</strong> 
+                        Llama al <a href="tel:024"><strong>024</strong></a> o al Teléfono de la Esperanza <a href="tel:717003717"><strong>717 003 717</strong></a>.
+                    </li>
+                    <li>
+                        <strong>Argentina — Centro de Asistencia al Suicida:</strong> 
+                        Llama al <a href="tel:135"><strong>135</strong></a> (CABA/GBA) o al <a href="tel:01152751135"><strong>(011) 5275-1135</strong></a> desde todo el país.
+                    </li>
+                    <li>
+                        <strong>Colombia — Línea Nacional de Salud Mental:</strong> 
+                        Marca al <a href="tel:106"><strong>106</strong></a> o al <a href="tel:192"><strong>192</strong></a> (opción 4).
+                    </li>
+                    <li>
+                        <strong>Otro país:</strong> 
+                        Consulta directorios internacionales gratuitos en <a href="https://findahelpline.com/es" target="_blank" rel="noopener noreferrer">findahelpline.com/es</a>.
+                    </li>
+                </ul>
+            </article>
+        </section>
+    </main>
+
+    <footer class="container" style="text-align: center; margin-top: 2rem; opacity: 0.8;">
+        <small>Cuidar tu mente es tan importante como cuidar tu cuerpo.</small>
+    </footer>
+
+</body>
+</html>
